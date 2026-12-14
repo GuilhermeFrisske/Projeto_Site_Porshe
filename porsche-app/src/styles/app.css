@@ -1,0 +1,14 @@
+.experience { min-height: 100vh; padding: 28px clamp(20px, 5vw, 76px) 22px; background: radial-gradient(ellipse at 75% 48%, #292a2c 0%, #171819 38%, #101010 76%); display: flex; flex-direction: column; }
+.topbar, footer { display: flex; justify-content: space-between; align-items: center; letter-spacing: .18em; font-size: 10px; color: #929292; }
+.brand { color: #f5f5f5; font: 800 19px 'Manrope', sans-serif; letter-spacing: .24em; }
+.hero { flex: 1; min-height: 620px; display: grid; grid-template-columns: minmax(280px, .85fr) minmax(0, 1.4fr); align-items: center; gap: 24px; }
+.copy { position: relative; z-index: 1; }
+.eyebrow { color: #d3a1a4; letter-spacing: .22em; font-size: 10px; font-weight: 700; }
+h1 { font: 600 clamp(38px, 5vw, 68px)/1.08 'Manrope', sans-serif; letter-spacing: -.055em; margin: 22px 0; }
+.description { max-width: 390px; color: #a8a8a8; line-height: 1.8; font-size: 14px; }
+.status { display: inline-block; margin-top: 28px; color: #d1d1d1; font-size: 9px; letter-spacing: .12em; border-left: 2px solid #b71924; padding: 8px 0 8px 12px; }
+.viewer { height: min(68vh, 620px); min-height: 380px; position: relative; overflow: hidden; border: 1px solid #ffffff12; border-radius: 4px; background: radial-gradient(ellipse, #393b3d 0%, #202123 55%, #151617 100%); }
+.viewer canvas { width: 100%; height: 100%; }
+.viewer-hint { position: absolute; bottom: 18px; right: 20px; color: #aaa; font-size: 9px; letter-spacing: .18em; pointer-events: none; }
+footer { border-top: 1px solid #ffffff18; padding-top: 18px; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; padding: 70px 0 30px; gap: 30px; } .viewer { height: 430px; min-height: 340px; } h1 { font-size: clamp(38px, 11vw, 56px); } footer { font-size: 8px; } }
